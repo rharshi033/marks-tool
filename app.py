@@ -21,3 +21,8 @@ def main():
 
 if __name__ == "__main__":
 	main()
+
+
+from stats import average, highest, lowest
+...
+print("Lowest :", lowest(MARKS))
